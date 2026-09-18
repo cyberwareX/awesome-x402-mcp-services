@@ -5,6 +5,7 @@ Curated list of awesome commercial services that require x402 payments and use M
 ### Table of Contents
 
 - [Search](#search)
+- [Documents & Security](#documents--security)
 
 ### Helpful Links
 
@@ -15,6 +16,10 @@ Curated list of awesome commercial services that require x402 payments and use M
 ### Search
 
 - [Recall Kitchen](https://recallkitchen.com/docs/#mcp) offers search for product, food, and vehicle recalls.
+
+### Documents & Security
+
+- [quitametadatos](https://github.com/jostoz/quitametadatos) offers metadata stripping, document risk scanning (macros, JavaScript in PDF, external database connections), and secret/credential detection in text or code, all pay-per-call with no accounts.
 
 ## Developers
 
